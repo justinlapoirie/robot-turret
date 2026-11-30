@@ -1,2 +1,23 @@
-# robot-turret
-Nerf Jolt and webcam mounted to a pan-tilt system - use motion tracking to adjust the angles of the pan-tilt system, fire when target is stationary
+# Autonomous Robot Turret
+Current Prototype Implementation: 
+- motion-tracking system utilizes stationary camera to track a selected color from camera feed
+- data sent over uart usb connection to nucleo board
+- nucleoboard adjusts led brightness based on servo input
+
+Purpose: establish functionality and connection between python script and nucleo board program
+- display actual usage of data from script via LED changes
+
+System States
+HALT (red): safe state, not reading from motion-capture, no inputs to servo
+READY (green): servos reset to default pan-tilt angles, jolt was manually reloaded, system ready to go
+LIVE (blue): system is live, and actively using motion-tracking data to adjust system servos
+             when a target has been stationary for a period of time, tracker sends fire command, 
+             nucleo board sends signal to trigger servo to shoot weapon. 
+             System is autonomous as in it aims and fires the blaster on its own
+
+
+Future Implementation
+- motion-tracking system utilizes camera mounted to pan-tilt system in order to fire a Nerf Jolt situated on the same system
+- system is controlled by servos manipulated by a microcontroller (nucleo board f401re)
+- button toggles system state, microcontroller maintains connection with python script to prevent desync
+- LEDs can still be used to display system state, same in prototype implementation
