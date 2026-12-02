@@ -1,11 +1,6 @@
 # Autonomous Robot Turret
-Current Prototype Implementation: 
-- motion-tracking system utilizes stationary camera to track a selected color from camera feed
-- data sent over uart usb connection to nucleo board
-- nucleoboard adjusts led brightness based on servo input
-
-Purpose: establish functionality and connection between python script and nucleo board program
-- display actual usage of data from script via LED changes
+Description: use motion tracking system to control an auto-turret that automatically fires when the target is stationary.
+Developed over multiple iterations for a collaborative Embedded Systems Project
 
 System States
 HALT (red): safe state, not reading from motion-capture, no inputs to servo
@@ -15,6 +10,24 @@ LIVE (blue): system is live, and actively using motion-tracking data to adjust s
              nucleo board sends signal to trigger servo to shoot weapon. 
              System is autonomous as in it aims and fires the blaster on its own
 
+
+# Test1 Implementation: 
+- motion-tracking system utilizes stationary camera to track a selected color from camera feed
+- algorithm concerts camera data into servo adjustment commands
+- data sent over uart usb connection to nucleo board
+- nucleoboard adjusts led brightness based on camera input
+
+Purpose: establish functionality and connection between python script and nucleo board program
+- display actual usage of data from script via LED changes
+
+# Test2 Implementation
+- motion-tracking system utilizes stationary camera to track a selected color from a camera feed
+- algorithm converts camera data into servo adjustment commands
+- data sent over uart usb connection to nucleo board
+- nucleo board adjusts LED brightness based on camera input
+- servos make adjustments based on the motion-tracking input, needs work
+
+Purpose: test motion-tracking to servo output, servo angle reset during ready state
 
 Future Implementation
 - motion-tracking system utilizes camera mounted to pan-tilt system in order to fire a Nerf Jolt situated on the same system
