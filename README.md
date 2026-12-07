@@ -29,8 +29,18 @@ Purpose: establish functionality and connection between python script and nucleo
 
 Purpose: test motion-tracking to servo output, servo angle reset during ready state
 
-Future Implementation
+# Final Implementation
 - motion-tracking system utilizes camera mounted to pan-tilt system in order to fire a Nerf Jolt situated on the same system
 - system is controlled by servos manipulated by a microcontroller (nucleo board f401re)
 - button toggles system state, microcontroller maintains connection with python script to prevent desync
 - LEDs can still be used to display system state, same in prototype implementation
+
+# Set-up Guide
+1. Create Python Environment, install dependencies, add motionTracker.py to .venv (or whatever you are using)
+2. In Windows: Settings --> Bluetooth and Devices --> Cameras, only have desired webcam enabled, disable others
+3. Download Mbed Studio (or similar) to load RobotTurret.cpp onto microcontroller (Nucleo Board F401RE in our case)
+4. Follow Breadboard setup below for electronic set-up
+5. Run RobotTurret.cpp, nucleo board should be accepting input
+6. Run motionTracker.py via terminal: /.venv/Scripts python.exe motionTracker.py --port COM3
+7. Camera preview appears, use mouse to select target to track (if camera doesn't launch, close USB data feed in Mbed)
+8. Use buttn on breadboard to control states and test device
