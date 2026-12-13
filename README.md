@@ -378,3 +378,6 @@ The limits in the firmware and the script must stay consistent. Widen them only 
 | Nucleo resets or a servo stutters when servos move | A 2 A supply is sagging during a current spike. Keep the trigger pull no further than needed and check the ground joints. A 470-1000 µF capacitor across a supply's leads at the servo is an optional fix. |
 | Trigger does not fire reliably | Increase the pull slightly (lower `TRIGGER_PULL_US`), use non-stretchy string, and secure the knots. Do not pull far past the trigger's click, or the servo stalls. |
 | Wrong target is tracked | Click the center of the target again in good lighting, remove other objects of the same color from view, or choose a more saturated color. |
+
+
+Developed by Justin Lapoirie, Wesley Loewenberg, Ian Lindsey
