@@ -61,6 +61,9 @@ stateDiagram-v2
     FIRING --> HALT: abort button
 ```
 
+## Video Demonstration
+[![Video Title](https://img.youtube.com/vi/bFJL_b2r8w0/0.jpg)](https://www.youtube.com/watch?v=bFJL_b2r8w0)
+
 ## Hardware
 
 | Qty | Item |
